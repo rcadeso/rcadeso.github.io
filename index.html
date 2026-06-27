@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryan So · Data Scientist</title>
+  <meta name="description" content="Data Scientist portfolio — machine learning, analytics, and data-driven products." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────────── -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">RS<span class="nav-logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#metrics">Stats</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="assets/ryan-so-resume.pdf" class="btn btn-outline" target="_blank">Resume ↗</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-icon">☀</span>
+      </button>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#about">About</a>
+    <a href="#metrics">Stats</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="assets/ryan-so-resume.pdf" target="_blank">Resume ↗</a>
+  </div>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────────────────────── -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Hi, I'm Ryan So 👋</p>
+      <h1 class="hero-headline">I turn messy data<br/>into clear decisions.</h1>
+      <p class="hero-sub">Data Scientist specializing in machine learning, statistical modeling, and building scalable data pipelines. Currently seeking full-time roles in industry.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-chart-card">
+        <p class="chart-label">Model accuracy over training epochs</p>
+        <canvas id="heroChart" height="160"></canvas>
+      </div>
+      <div class="hero-badges">
+        <span class="badge badge-blue">Python</span>
+        <span class="badge badge-teal">PyTorch</span>
+        <span class="badge badge-amber">SQL</span>
+        <span class="badge badge-purple">Spark</span>
+        <span class="badge badge-green">scikit-learn</span>
+        <span class="badge badge-coral">dbt</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">scroll ↓</div>
+</section>
+
+<!-- ── ABOUT ─────────────────────────────────────────────────── -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-avatar-col">
+      <div class="avatar-ring">
+        <div class="avatar-initials">RS</div>
+      </div>
+      <div class="about-social">
+        <a href="https://github.com/rcadeso" target="_blank" class="social-link">GitHub</a>
+        <a href="https://linkedin.com/in/ryancadeso" target="_blank" class="social-link">LinkedIn</a>
+        <a href="https://kaggle.com/yourusername" target="_blank" class="social-link">Kaggle</a>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="section-eyebrow">About me</p>
+      <h2 class="section-title">Building at the intersection of data and product</h2>
+      <p class="about-body">I'm a senior Data Science student at UCLA, graduating in December 2026. I love working on problems where the data is hard — messy, sparse, or high-dimensional — and where the output actually changes how someone makes a decision.</p>
+      <p class="about-body">My work spans supervised learning, time-series forecasting, NLP, and data engineering. I've interned at two startups, contributed to open-source tooling, and published a Kaggle notebook with 1,200+ upvotes.</p>
+      <div class="about-chips">
+        <span class="chip">📍 Los Angeles, CA</span>
+        <span class="chip">🎓 B.S. Statistics & Data Science, UCLA '27</span>
+        <span class="chip">🔎 Open to part-time / full-time</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── METRICS ─────────────────────────────────────────────────── -->
+<section class="section section-alt" id="metrics">
+  <div class="container">
+    <p class="section-eyebrow text-center">By the numbers</p>
+    <h2 class="section-title text-center">A quick look at my track record</h2>
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <span class="metric-num" data-target="12">6</span>
+        <span class="metric-label">Projects shipped</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-num" data-target="3">2</span>
+        <span class="metric-label">Internships</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-num" data-target="1200" data-suffix="+">4</span>
+        <span class="metric-label">Intramural Championships</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-num" data-target="8">33"</span>
+        <span class="metric-label">Vertical Jump</span>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ─────────────────────────────────────────────────── -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="section-eyebrow">Work</p>
+    <div class="projects-header">
+      <h2 class="section-title">Highlighted projects</h2>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">ML / AI</button>
+        <button class="filter-btn" data-filter="nlp">NLP</button>
+        <button class="filter-btn" data-filter="viz">Data Viz</button>
+        <button class="filter-btn" data-filter="engineering">Engineering</button>
+      </div>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <div class="project-card" data-tags="ml">
+        <div class="project-tag-row">
+          <span class="project-tag">ML / AI</span>
+          <div class="project-links">
+            <a href="#" class="project-link" target="_blank">GitHub ↗</a>
+            <a href="#" class="project-link" target="_blank">Demo ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">AI AGENT (163)</h3>
+        <p class="project-desc">TUNGTUNGTUNG.</p>
+        <div class="project-metrics">
+          <span class="pm">4th place</span>
+          <span class="pm">Precision: 87%</span>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Ollama</span>
+          <span class="stack-pill">Git</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-tags="nlp">
+        <div class="project-tag-row">
+          <span class="project-tag">NLP</span>
+          <div class="project-links">
+            <a href="https://github.com/dmychen/ImageCaptioningAttack" class="project-link" target="_blank">GitHub ↗</a>
+            <a href="assets/CS_162_Final_Project_Report.pdf" class="project-link" target="_blank">Paper ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Visual Language Grounding</h3>
+        <p class="project-desc">TUNGTUNGTUNG Robust examples</p>
+        <div class="project-metrics">
+          <span class="pm">F1: 0.84</span>
+          <span class="pm">14K transcripts</span>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Hugging Face</span>
+          <span class="stack-pill">FinBERT</span>
+          <span class="stack-pill">Pandas</span>
+          <span class="stack-pill">Plotly</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-tags="viz">
+        <div class="project-tag-row">
+          <span class="project-tag">Data Viz</span>
+          <div class="project-links">
+            <a href="assets/C9TheDecoders.pdf" class="project-link" target="_blank">SlideDeck ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Datafest 2024</h3>
+        <p class="project-desc">TUNGTUNGTUNGConsulting for edutech company.  Optimizing question type for student learning </p>
+        <div class="project-metrics">
+          <span class="pm">Regression Model</span> 
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">R</span>
+          <span class="stack-pill">Regression</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-tags="viz">
+        <div class="project-tag-row">
+          <span class="project-tag">ML</span>
+          <div class="project-links">
+            <a href="#" class="project-link" target="_blank">GitHub ↗</a>
+            <a href="/assets/STATS_143_CNN_Report.pdf" class="project-link" target="_blank">Paper ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">CNN Architecture Design</h3>
+        <p class="project-desc">TUNGTUNGTUNG </p>
+        <div class="project-metrics">
+          <span class="pm">140 years of data</span>
+          <span class="pm">1,200+ upvotes</span>
+          <span class="pm">Top 1% notebook</span>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Plotly</span>
+          <span class="stack-pill">NumPy</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-tags="ml">
+        <div class="project-tag-row">
+          <span class="project-tag">ML / AI</span>
+          <div class="project-links">
+            <a href="#" class="project-link" target="_blank">GitHub ↗</a>
+            <a href="/assets/STATS_101B_Design_Report.pdf" class="project-link" target="_blank">Report ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Experimental Design(101B)</h3>
+        <p class="project-desc">TUNGTUNGTUNG </p>
+        <div class="project-metrics">
+          <span class="pm">MAPE: 9.3%</span>
+          <span class="pm">2,000+ SKUs</span>
+          <span class="pm">30 stores</span>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Prophet</span>
+          <span class="stack-pill">LightGBM</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-tags="ml">
+        <div class="project-tag-row">
+          <span class="project-tag">ML · Data Viz</span>
+          <div class="project-links">
+            <a href="#" class="project-link" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Predicting Skin Cancer(101C)</h3>
+        <p class="project-desc">TUNGTUNGTUNG </p>
+        <div class="project-metrics">
+          <span class="pm">Accuracy: 60.6%</span>
+          <span class="pm">27th place</span>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">R</span>
+          <span class="stack-pill">XG Boost</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ─────────────────────────────────────────────────── -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <p class="section-eyebrow">Toolkit</p>
+    <h2 class="section-title">Skills &amp; technologies</h2>
+    <div class="skills-layout">
+      <div class="skills-chart-col">
+        <div class="chart-card">
+          <p class="chart-card-label">Skill depth by area</p>
+          <canvas id="radarChart" width="300" height="300"></canvas>
+        </div>
+      </div>
+      <div class="skills-list-col">
+        <div class="skill-group">
+          <h4 class="skill-group-title">Languages</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span class="skill-name">Python</span>
+              <div class="skill-track"><div class="skill-fill" data-width="96"></div></div>
+              <span class="skill-pct">96%</span>
+            </div>
+            <div class="skill-bar-item">
+              <span class="skill-name">SQL</span>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar-item">
+              <span class="skill-name">R</span>
+              <div class="skill-track"><div class="skill-fill" data-width="72"></div></div>
+              <span class="skill-pct">72%</span>
+            </div>
+            <div class="skill-bar-item">
+              <span class="skill-name">Scala</span>
+              <div class="skill-track"><div class="skill-fill" data-width="24"></div></div>
+              <span class="skill-pct">55%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">ML / Data</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">scikit-learn</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">XGBoost</span>
+            <span class="skill-tag">Hugging Face</span>
+            <span class="skill-tag">MLflow</span>
+
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">Data Engineering</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Apache Spark</span>
+            <span class="skill-tag">Kafka</span>
+            <span class="skill-tag">Airflow</span>
+            <span class="skill-tag">dbt</span>
+            <span class="skill-tag">BigQuery</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">Cloud &amp; Tools</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS (S3, EC2, Lambda)</span>
+            <span class="skill-tag">GCP</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Streamlit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ─────────────────────────────────────────────────── -->
+<section class="section" id="experience">
+  <div class="container">
+    <p class="section-eyebrow">Background</p>
+    <h2 class="section-title">Experience &amp; education</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot timeline-dot-edu"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-date">Sep 2023 – Dec 2026</span>
+            <span class="timeline-type edu">Education</span>
+          </div>
+          <h3 class="timeline-title">B.S. Data Science</h3>
+          <p class="timeline-org">University of California, Los Angeles</p>
+          <ul class="timeline-bullets">
+            <li>GPA: 3.77 / 4.0 · Dean's List</li>
+            <li>Relevant coursework: Probability, Machine Learning, Neural Networks, Databases, NLP</li>
+            <li>Activities: DataResolutions, Providence Consulting, Asian American Christian Fellowship, Intramural Champion</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-date">Jun 2026 – Sep 2026</span>
+            <span class="timeline-type work">Internship</span>
+          </div>
+          <h3 class="timeline-title">Data Science Intern</h3>
+          <p class="timeline-org">Centene Corporation · Remote </p>
+          <ul class="timeline-bullets">
+            <li><b>COMING SOON ... </b></li>
+          </ul>
+          <div class="timeline-stack">
+            <span class="stack-pill">Python</span><span class="stack-pill">SQL</span><span class="stack-pill">Databricks</span><span class="stack-pill">Snowflake</span><span class="stack-pill">Airflow</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-date">Mar 2026 – Jun 2026</span>
+            <span class="timeline-type contract">Contract</span>
+          </div>
+          <h3 class="timeline-title">AI Consultant</h3>
+          <p class="timeline-org">Ziggma · Los Angeles, CA</p>
+          <ul class="timeline-bullets">
+            <li><b>COMING SOON ...</b></li>
+          </ul>
+          <div class="timeline-stack">
+            <span class="stack-pill">Python</span><span class="stack-pill">Ollama</span><span class="stack-pill">Git</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-date">Jun 2025 – May 2026</span>
+            <span class="timeline-type work">Internship</span>
+          </div>
+          <h3 class="timeline-title">Data Analyst Intern</h3>
+          <p class="timeline-org">Ames Capital Partners · Remote</p>
+          <ul class="timeline-bullets">
+            <li>Automated data collection with a Python web scraper using Playwright, saving 100+ hours of manual entry per month.</li>
+            <li>Identified and processed denied insurance claims with Python and MySQL, recovering $120,000 annually.</li>
+            <li>Authored 20+ ad-hoc queries in SQL to audit 80K+ dental procedures, supporting prescriptive decision-making.</li>
+            <li>Designed optimized SQL queries and built executive-facing Excel dashboards to visualize KPIs and business trends.</li>
+          </ul>
+          <div class="timeline-stack">
+            <span class="stack-pill">SQL</span><span class="stack-pill">Python</span><span class="stack-pill">Excel</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-date">Mar 2025 – Jun 2025</span>
+            <span class="timeline-type contract">Contract</span>
+          </div>
+          <h3 class="timeline-title">Data Analyst</h3>
+          <p class="timeline-org">World Vision · Los Angeles, CA</p>
+          <ul class="timeline-bullets">
+            <li>Transformed large, unstructured datasets (50K+ entries) through advanced data cleaning and preprocessing for EDA.</li>
+            <li>Produced a 12-page reproducible analysis report in R Markdown, ensuring transparency and reusability of methods.</li>
+            <li>Developed interactive Power BI dashboards to measure child welfare program effectiveness, driving actionable insights.</li>
+          </ul>
+          <div class="timeline-stack">
+            <span class="stack-pill">R</span><span class="stack-pill">Power BI</span><span class="stack-pill">Excel</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ─────────────────────────────────────────────────── -->
+<section class="section section-alt" id="contact">
+  <div class="container contact-inner">
+    <p class="section-eyebrow">Say hello</p>
+    <h2 class="section-title">Let's work together</h2>
+    <p class="contact-sub">I'm actively looking for part-time or full-time Data Scientist roles starting summer 2027. If you have an interesting problem or just want to chat data, my inbox is always open.</p>
+    <div class="contact-cards">
+      <a href="mailto:rso48@ucla.edu" class="contact-card">
+        <span class="contact-icon">✉</span>
+        <span class="contact-card-label">Email</span>
+        <span class="contact-card-val">rso48@ucla.edu</span>
+      </a>
+      <a href="https://linkedin.com/in/ryancadeso" target="_blank" class="contact-card">
+        <span class="contact-icon">in</span>
+        <span class="contact-card-label">LinkedIn</span>
+        <span class="contact-card-val">linkedin.com/in/ryancadeso</span>
+      </a>
+      <a href="https://github.com/rcadeso" target="_blank" class="contact-card">
+        <span class="contact-icon">⌥</span>
+        <span class="contact-card-label">GitHub</span>
+        <span class="contact-card-val">github.com/rcadeso</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
